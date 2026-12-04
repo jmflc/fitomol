@@ -2,6 +2,7 @@ project:
   type: website
 
 website:
+  favicon: "Fotos/fitomol.png"
   navbar:
     logo: "Fotos/fitomol2.png"
     left:
@@ -11,6 +12,8 @@ website:
         text: Equipe
       - href: publicacoes.qmd
         text: Publicações
+      - href: patentes.qmd
+        text: Patentes
       - href: resinario.qmd
         text: Resinário
       - href: colecao.qmd

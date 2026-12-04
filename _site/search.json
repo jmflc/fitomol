@@ -7,18 +7,18 @@
     "text": "TipEm Construção\n\n\n\nEsta seção apresentará as informações sobre o nosso Resinário. Estamos preparando o conteúdo."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "publicacoes.html",
-    "href": "publicacoes.html",
+    "objectID": "colecao.html",
+    "href": "colecao.html",
     "title": "",
     "section": "",
-    "text": "A New Root and Trunk Rot Disease of Grapevine Plantlets Caused by Fusarium in Four Species Complexes\n    Cruz, J. M. F. L.; Farias, O. R.; Araújo, B. C. L.; Rivera, A. V.; Souza, C. R.; Souza, J. T. Journal of Fungi, 11(3), 230, 2025.\n  \n\n\n\n\n\n\n\n\nTipEm Construção\n\n\n\nEstamos organizando nossa lista de publicações científicas.\nEm breve, todos os links dos nossos artigos estarão disponíveis aqui."
+    "text": "TipEm Construção\n\n\n\nInformações detalhadas sobre nossa coleção biológica serão publicadas em breve."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
+    "section": "",
+    "text": "Sobre\n\n     O Laboratório de Fitopatologia Molecular dedica-se à pesquisa de excelência em fitopatologia, focando especialmente em:\n      1. Diversidade de microrganismos benéficos e fitopatogênicos\n      2. Interações planta-patógeno e com microrganismos benéficos\n      3. Controle biológico de patógenos de plantas\n     Aqui no nosso site, você pode conhecer nossa equipe, explorar nossas publicações mais recentes e conferir nossos resinário.\n\n\n\n\nNossos Objetivos\n\n\nDesenvolvimento de novas tecnologias para o campo.\nFormação de pesquisadores de alto nível.\nColaboração científica internacional.\n\n\n\n\n\nApoio e Colaboração"
   },
   {
     "objectID": "equipe.html",
@@ -70,17 +70,31 @@
     "text": "Técnico Administrativo\n\n\n\n\n\n\n\nLuísa Oliveira Reis  Assistente Laboratorial  Lattes | ORCID"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
+    "objectID": "publicacoes.html",
+    "href": "publicacoes.html",
     "title": "",
     "section": "",
-    "text": "Sobre\n\n     O Laboratório de Fitopatologia Molecular dedica-se à pesquisa de excelência em fitopatologia, focando especialmente em:\n      1. Diversidade de microrganismos benéficos e fitopatogênicos\n      2. Interações planta-patógeno e com microrganismos benéficos\n      3. Controle biológico de patógenos de plantas\n     Aqui no nosso site, você pode conhecer nossa equipe, explorar nossas publicações mais recentes e conferir nossos resinário.\n\n\n\n\nNossos Objetivos\n\n\nDesenvolvimento de novas tecnologias para o campo.\nFormação de pesquisadores de alto nível.\nColaboração científica internacional.\n\n\n\n\n\nApoio e Colaboração"
+    "text": "A New Root and Trunk Rot Disease of Grapevine Plantlets Caused by Fusarium in Four Species Complexes\n    Cruz, J. M. F. L.; Farias, O. R.; Araújo, B. C. L.; Rivera, A. V.; Souza, C. R.; Souza, J. T. Journal of Fungi, 11(3), 230, 2025.\n  \n\n\n\n\n\n\n\n\nTipEm Construção\n\n\n\nEstamos organizando nossa lista de publicações científicas.\nEm breve, todos os links dos nossos artigos estarão disponíveis aqui."
   },
   {
-    "objectID": "colecao.html",
-    "href": "colecao.html",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "patentes.html",
+    "href": "patentes.html",
     "title": "",
     "section": "",
-    "text": "TipEm Construção\n\n\n\nInformações detalhadas sobre nossa coleção biológica serão publicadas em breve."
+    "text": "Inventores: Nome 1; Nome 2; Nome 3\nNúmero do pedido: BR XX XXXX XXXXXX X\nDepósito: dia/mês/ano · Situação: depositada ou concedida\nResumo: uma ou duas frases sobre a invenção.\nConsultar no INPI"
+  },
+  {
+    "objectID": "patentes.html#título-da-patente",
+    "href": "patentes.html#título-da-patente",
+    "title": "",
+    "section": "",
+    "text": "Inventores: Nome 1; Nome 2; Nome 3\nNúmero do pedido: BR XX XXXX XXXXXX X\nDepósito: dia/mês/ano · Situação: depositada ou concedida\nResumo: uma ou duas frases sobre a invenção.\nConsultar no INPI"
   }
 ]

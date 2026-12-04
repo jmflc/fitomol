@@ -1,0 +1,11 @@
+## Título da patente
+
+**Inventores:** Nome 1; Nome 2; Nome 3
+
+**Número do pedido:** BR XX XXXX XXXXXX X
+
+**Depósito:** dia/mês/ano · **Situação:** depositada ou concedida
+
+**Resumo:** uma ou duas frases sobre a invenção.
+
+[Consultar no INPI](https://busca.inpi.gov.br/pePI/)
