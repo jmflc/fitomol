@@ -248,3 +248,25 @@ img {
     font-size: 1rem !important;
   }
 }
+
+/* logo menor no celular */
+@media (max-width: 767px) {
+  .navbar .navbar-brand-logo,
+  .navbar .navbar-brand-logo img,
+  .navbar .navbar-logo {
+    height: 28px !important;
+    max-height: 28px !important;
+    width: auto !important;
+  }
+
+  .navbar .navbar-brand-container,
+  .navbar .navbar-brand {
+    overflow: visible !important;
+    margin: 0 !important;
+  }
+
+  .navbar {
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+  }
+}
