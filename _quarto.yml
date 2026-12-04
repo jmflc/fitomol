@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  favicon: "Fotos/fitomol.jpeg"
+  favicon: "Fotos/fitomol2.jpeg"
   navbar:
     logo: "Fotos/fitomol2.png"
     left:
@@ -23,7 +23,7 @@ format:
   html:
     theme: cosmo
     css: styles.css
-    toc: true
+    toc: false
 
 editor: visual
 
