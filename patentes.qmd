@@ -1,12 +1,48 @@
-## Título da patente
+---
+pagetitle:  "Patentes"
+---
 
-**Inventores:** Nome 1; Nome 2; Nome 3
+------------------------------------------------------------------------
 
-**Depósito:** dia/mês/ano · **Situação:** em análise
+## Formulação à base de *Bacillus* sp. e *Priestia* sp. para promover o enraizamento e o desenvolvimento de mudas de videira
+
+**Inventores:** Jorge Teodoro de Souza, Claudia Rita de Souza, Brunno Cassiano Lemos Araújo e José Manoel Ferreira de Lima Cruz
+
+**Depósito:** XX/XX/XXXX· **Situação:** em análise
 
 **Número do pedido:** BR XX XXXX XXXXXX X
 
-**Resumo:** uma ou duas frases sobre a invenção.
+**Resumo:** Processo e formulação à base de bactérias da família *Bacillaceae* para promover o enraizamento e o desenvolvimento inicial de mudas de videira. A tecnologia favorece o pegamento, o crescimento das raízes e da parte aérea e o acúmulo de biomassa, resultando em mudas mais vigorosas e uniformes, com menos perdas no viveiro.
+
+[Consultar no INPI](https://busca.inpi.gov.br/pePI/) 
+
+<br>
+
+------------------------------------------------------------------------
+
+```{=html}
+<style>
+/* espaço entre a linha separadora e o título seguinte */
+main.content hr { margin: 25px 0 10px; }
+
+/* título mais perto da linha de baixo */
+main.content h2 {
+  margin-top: 0 !important;
+  padding-bottom: 2px;
+  margin-bottom: 12px;
+}
+</style>
+```
+
+## Formulações a base de papaína para o controle de patógenos zoospóricos em sistemas agrícolas
+
+**Inventores:** Filippe Elias de Freitas Soares, Alejandra Valencia Rivera, Hugo Leonardo André Genier, José Manoel Ferreira de Lima Cruz, Ingrid Gomes Duarte, Otília Ricardo de Farias, Claudia Rita de Souza e Jorge Teodoro de Souza
+
+**Depósito:** XX/XX/XXXX· **Situação:** em análise
+
+**Número do pedido:** BR XX XXXX XXXXXX X
+
+**Resumo:** Formulação à base de papaína, enzima obtida do mamoeiro (*Carica papaya*), para o manejo de fitopatógenos que produzem zoósporos. Em ensaios *in vitro*, reduziu a liberação e a motilidade dos zoósporos e causou alterações em sua morfologia. Em folhas destacadas de videira, reduziu a esporulação de *Plasmopara viticola*, agente causal do míldio. A tecnologia tem potencial como alternativa ou complemento ao controle químico.
 
 [Consultar no INPI](https://busca.inpi.gov.br/pePI/)
 
