@@ -1,5 +1,9 @@
 project:
   type: website
+  resources:
+    - Fotos/favicon.png
+    - Fotos/fitomol_logo.png
+    - colecao.csv
 
 website:
   favicon: "Fotos/favicon.png"
@@ -26,4 +30,3 @@ format:
     toc: false
 
 editor: visual
-

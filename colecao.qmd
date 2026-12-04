@@ -8,10 +8,63 @@ pagetitle: "Coleção"
 
 ------------------------------------------------------------------------
 
-::: callout-tip
-## Em Construção
+Busque pelo código do isolado ou pelo nome da espécie.
 
-Informações detalhadas sobre nossa coleção biológica serão publicadas em breve.
-:::
+```{=html}
+<input id="busca" type="search" class="form-control" placeholder="Ex.: LFM041 ou Fusarium">
+<div id="resultado" style="margin-top:15px"></div>
+
+<script>
+const caixa = document.getElementById("busca");
+const saida = document.getElementById("resultado");
+const limpa = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+let colunas = [], linhas = [];
+
+fetch("colecao.csv")
+  .then(r => { if (!r.ok) throw new Error(); return r.text(); })
+  .then(texto => {
+    const tabela = texto.trim().split(/\r?\n/).map(l => l.split(";"));
+    colunas = tabela.shift();
+    linhas = tabela;
+    buscar();
+  })
+  .catch(() => saida.textContent = "Não foi possível carregar a coleção.");
+
+function buscar() {
+  const termo = limpa(caixa.value);
+  saida.textContent = "";
+  if (termo.length < 3 || !colunas.length) return;
+
+  const achados = linhas.filter(l =>
+    limpa(l[0] || "").includes(termo) || limpa(l[1] || "").includes(termo));
+
+  if (!achados.length) { saida.textContent = "Nenhum registro encontrado."; return; }
+
+  achados.sort((a, b) => (limpa(b[0]) === termo) - (limpa(a[0]) === termo));
+
+  const total = document.createElement("p");
+  total.textContent = achados.length + " registro(s)" +
+    (achados.length > 50 ? ", mostrando os 50 primeiros" : "");
+  saida.append(total);
+
+  achados.slice(0, 50).forEach(l => {
+    const cartao = document.createElement("div");
+    cartao.style.cssText = "border-bottom:1px solid #ddd; padding:10px 0";
+    colunas.forEach((nome, i) => {
+      const p = document.createElement("div");
+      const rotulo = document.createElement("strong");
+      rotulo.textContent = nome + ": ";
+      const valor = document.createElement(i === 1 ? "em" : "span");
+      valor.textContent = l[i] || "-";
+      p.append(rotulo, valor);
+      cartao.append(p);
+    });
+    saida.append(cartao);
+  });
+}
+
+caixa.addEventListener("input", buscar);
+</script>
+```
 
 ------------------------------------------------------------------------
