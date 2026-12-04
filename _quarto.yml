@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  favicon: "Fotos/fitomol.png"
+  favicon: "Fotos/fitomol.jpeg"
   navbar:
     logo: "Fotos/fitomol2.png"
     left:
