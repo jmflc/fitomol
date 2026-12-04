@@ -8,16 +8,31 @@ pagetitle: "Coleção"
 
 ------------------------------------------------------------------------
 
-Busque pelo código do isolado ou pelo nome da espécie.
+Busque pelo código ou pela espécie, ou use os filtros.
 
 ```{=html}
-<input id="busca" type="search" class="form-control" placeholder="Ex.: LFM041 ou Fusarium">
+<div style="display:flex; gap:10px; flex-wrap:wrap">
+  <select id="tipo" class="form-select" style="width:auto" aria-label="Tipo">
+    <option value="">Todos os tipos</option>
+    <option value="0">Fungo</option>
+    <option value="1">Bactéria</option>
+  </select>
+  <select id="genero" class="form-select" style="width:auto" aria-label="Gênero">
+    <option value="">Todos os gêneros</option>
+  </select>
+  <input id="busca" type="search" class="form-control" style="flex:1; min-width:200px" placeholder="Ex.: LFM041 ou Fusarium">
+</div>
 <div id="resultado" style="margin-top:15px"></div>
 
 <script>
 const caixa = document.getElementById("busca");
+const tipo = document.getElementById("tipo");
+const genero = document.getElementById("genero");
 const saida = document.getElementById("resultado");
-const limpa = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+const limpa = t => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+// o 1º número do código indica o tipo: LFM0... = fungo, LFM1... = bactéria
+const tipoDe = l => (l[0] || "").charAt(3);
+const generoDe = l => l[1] === "Não identificado" ? l[1] : (l[1] || "").split(" ")[0];
 let colunas = [], linhas = [];
 
 fetch("colecao.csv")
@@ -26,17 +41,29 @@ fetch("colecao.csv")
     const tabela = texto.trim().split(/\r?\n/).map(l => l.split(";"));
     colunas = tabela.shift();
     linhas = tabela;
+    listarGeneros();
     buscar();
   })
   .catch(() => saida.textContent = "Não foi possível carregar a coleção.");
 
+function listarGeneros() {
+  const nomes = [...new Set(linhas
+    .filter(l => !tipo.value || tipoDe(l) === tipo.value)
+    .map(generoDe))].sort();
+  genero.length = 1;
+  nomes.forEach(n => genero.add(new Option(n, n)));
+}
+
 function buscar() {
   const termo = limpa(caixa.value);
   saida.textContent = "";
-  if (termo.length < 3 || !colunas.length) return;
+  const filtrando = tipo.value || genero.value;
+  if (!colunas.length || (termo.length < 3 && !filtrando)) return;
 
   const achados = linhas.filter(l =>
-    limpa(l[0] || "").includes(termo) || limpa(l[1] || "").includes(termo));
+    (!tipo.value || tipoDe(l) === tipo.value) &&
+    (!genero.value || generoDe(l) === genero.value) &&
+    (!termo || limpa(l[0] || "").includes(termo) || limpa(l[1] || "").includes(termo)));
 
   if (!achados.length) { saida.textContent = "Nenhum registro encontrado."; return; }
 
@@ -64,6 +91,8 @@ function buscar() {
 }
 
 caixa.addEventListener("input", buscar);
+genero.addEventListener("change", buscar);
+tipo.addEventListener("change", () => { listarGeneros(); buscar(); });
 </script>
 ```
 

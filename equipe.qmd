@@ -30,7 +30,7 @@ td:first-child {
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Jorge.jpeg){width="120px"} | **Dr. Jorge Teodoro de Souza** <br> *Líder do Grupo* <br> Doutor em Fitopatologia. <br> Atua em Fitopatologia Molecular, Interação planta-patógeno e Controle Biológico. <br> [Lattes](http://lattes.cnpq.br/0203148511472345) \| [ORCID](https://orcid.org/0000-0002-2970-4525) |
 :::
 
@@ -38,15 +38,15 @@ td:first-child {
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Manoel.jpeg){width="120px"} | **Dr. José Manoel Ferreira de Lima Cruz** <br> *Pós-Doutorando* <br> Projeto: Desenvolvimento e uso de bioinsumos e produtos de baixo impacto para um manejo sustentável das doenças da videira em Minas Gerais <br> Área: Controle Biológico, Taxonomia, Biologia Molecular e Bioinformática <br> [Lattes](#0) \| [ORCID](#0) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Otilia.jpeg){width="120px"} | **Dra. Otília Ricardo de Farias** <br> *Pós-Doutoranda* <br> Projeto: Desenvolvimento e uso de bioinsumos e produtos de baixo impacto para um manejo sustentável das doenças da videira em Minas Gerais. <br> Área: Controle Biológico e Biotecnologia <br> [Lattes](http://lattes.cnpq.br/3912943711701774) \| [ORCID](https://orcid.org/0000-0002-0753-0712) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Ingrid.jpeg){width="120px"} | **Dra. Ingrid Gomes Duarte** <br> *Pós-Doutoranda* <br> Projeto: Desenvolvimento e uso de bioinsumos e produtos de baixo impacto para um manejo sustentável das doenças da videira em Minas Gerais <br> Área: Virologia e Biologia Molecular <br> [Lattes](#0) \| [ORCID](#0) |
 :::
 
@@ -54,31 +54,31 @@ td:first-child {
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Amir.PNG){width="120"} | **Amir Zolfaghary** <br> *Doutorando* em Fitopatologia <br> Projeto: Potential of nanoemulsions of phenolic monoterpenes and essential oils against *Plasmopara viticola* <br> Área: Controle Alternativo <br> [Lattes](#0) \| [ORCID](#0) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Ananda.jpeg){width="120px"} | **Ananda dos Santos Vieira** <br> *Doutoranda* em Fitopatologia <br> Projeto: Diversidade genética e patogenicidade de espécies de *Macrophomina* em soja <br> Área: Biologia de populações e Interação planta-patógeno <br> [Lattes](http://lattes.cnpq.br/7183779928476044) \| [ORCID](https://orcid.org/0000-0002-6910-409X) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Brunno.jpeg){width="120px"} | **Brunno Cassiano Lemos Araújo** <br> *Doutorando* em Fitopatologia <br> Projeto: *Pseudomonas*-mediated suppression of *Zymoseptoria tritici*: the role of hydrogen cyanide across fungal developmental stages <br> Área: Controle Biológico e Mutagênese <br> [Lattes](https://lattes.cnpq.br/9020660874576345) \| [ORCID](https://orcid.org/0009-0001-0220-8193) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Gustavo.jpeg){width="120px"} | **Gustavo Ferreira Macedo** <br> *Doutorando* em Microbiologia <br> Projeto: Primmer <br> Área: Microbiologia Agrícola <br> [Lattes](#0) \| [ORCID](#0) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Luana.jpeg){width="120px"} | **Luana Nascimento da Silva** <br> *Doutoranda* em Fitopatologia <br> Projeto: Nanopatículas de Trichoderma para biocontrole de patógenos da videira <br> Área: Biotecnologia e Bioquímico <br> [Lattes](http://lattes.cnpq.br/4702932543049309) \| [ORCID](https://orcid.org/0000-0003-0421-0235) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Lucia.jpeg){width="120px"} | **Nathalyna Lúcia Moreira Souza** <br> *Doutoranda* em Fitopatologia <br> Projeto: Diversidade de *Trichoderma* spp. em Restingas da Bahia e do Espírito Santo: Taxonomia, metataxonomia, espécies novas e antagonismo a *Agroathelia rolfsii* <br> Área: Controle Biológico, Taxonomia e Diversidade Genética <br> [Lattes](http://lattes.cnpq.br/6510577046232121) \| [ORCID](https://orcid.org/0009-0002-7343-7783) |
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Yuliana.jpeg){width="120px"} | **Rufina Yuliana Sorto Villalobos** <br> *Doutoranda* em Microbiologia <br> Projeto: Delimitação de espécies no clado Harzianum de *Trichoderma* utilizando RADSeq e sequenciamento genômico de baixa cobertura <br> Área: Taxonomia e Microbiologia Agrícola<br> [Lattes](#0) \| [ORCID](#0) |
 :::
 
@@ -86,13 +86,13 @@ td:first-child {
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Aleja.jpeg){width="120px"} | **Alejandra Valencia Rivera** <br> *Mestranda* em Fitopatologia <br> Projeto: Protease e *Bacillus* no controle de *Plasmopara viticola* <br> Área: Controle Biológico e Bioquímico <br> [Lattes](#0) \| [ORCID](#0) |
 :::
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Giovanna.jpeg){width="120px"} | **Giovanna Silveira Marques** <br> *Mestranda* em Microbiologia <br> Projeto: Avaliação do potencial micoparasita de isolados de *Trichoderma* spp. da restinga sobre escleródios de *Sclerotinia sclerotiorum* e caracterização do perfil enzimático <br> Área: Controle Biológico e Diversidade Genética<br> [Lattes](http://lattes.cnpq.br/2274558392560161) \| [ORCID](https://orcid.org/0009-0003-7837-1450) |
 :::
 
@@ -100,30 +100,30 @@ td:first-child {
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Carlos.jpeg){width="120px"} | **Carlos Augusto Corrêa** <br> *Estagiário* <br> Projeto: Período de vivência laboratorial <br> Área: Controle Biológico <br> [Lattes](https://lattes.cnpq.br/1118477650826000) \| [ORCID](https://orcid.org/0000-0003-2977-1346) |
 :::
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Julia.PNG){width="120px"} | **Júlia Ferreira Campos Lopes** <br> *Bolsista* <br> Projeto: Desenvolvimento de um produto formulado à base de *Bacillus* para o controle de *Meloidogyne incognita* e tolerância à seca em hortaliças <br> Área: Controle Biológico <br> [Lattes](http://lattes.cnpq.br/3305499644316012) \| [ORCID](https://orcid.org) |
 :::
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Ludmila.jpeg){width="120px"} | **Ludmilla Pereira Diniz Rezende** <br> *Bolsista* <br> Projeto: Desenvolvimento de um produto formulado a base de *Bacillus* para o controle de *Meloidogyne incognita* em alface <br> Área: Controle Biológico <br> [Lattes](http://lattes.cnpq.br/1580428395124886) \| [ORCID](https://orcid.org) |
 :::
 
 ::: {layout-ncol="1"}
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Pedro.jpeg){width="120px"} | **Pedro Arthur de Sousa Morgado Garcia** <br> *Estagiário* <br> Projeto: Análise de dados fitopatológicos. <br> Área: Controle Biológico <br> [Lattes](http://lattes.cnpq.br/7271608729119987) \| [ORCID](https://orcid.org) |
 :::
 
 ## Técnico Administrativo
 
 |  |  |
-|:-----------------------------:|:----------------------------------------|
+|:--:|:---|
 | ![](Fotos/Luisa.jpeg){width="120px"} | **Luísa Oliveira Reis** <br> *Assistente Laboratorial* <br> [Lattes](http://lattes.cnpq.br/1121146188041813) \| [ORCID](https://orcid.org/0009-0006-6408-7071) |
