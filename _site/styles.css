@@ -284,5 +284,5 @@ body::after {
 }
 
 @media (max-width: 767px) {
-  body::after { font-size: 9px; }
+  body::after { font-size: 9px !important; }
 }
