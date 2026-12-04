@@ -270,3 +270,19 @@ img {
     padding-bottom: 6px !important;
   }
 }
+
+/* assinatura no rodapé */
+body::after {
+  content: "© 2026 Laboratório de Fitopatologia Molecular · Desenvolvido por José Manoel F. L. Cruz";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 10px;
+  color: #ffffff;
+  font-size: 11px;
+}
+
+@media (max-width: 767px) {
+  body::after { font-size: 9px; }
+}
