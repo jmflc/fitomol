@@ -9,3 +9,15 @@
 **Resumo:** uma ou duas frases sobre a invenção.
 
 [Consultar no INPI](https://busca.inpi.gov.br/pePI/)
+
+------------------------------------------------------------------------
+
+::: callout-tip
+## Em Construção
+
+Estamos organizando nossa lista de publicações científicas.
+
+Em breve, todos os links dos nossos artigos estarão disponíveis aqui.
+:::
+
+------------------------------------------------------------------------

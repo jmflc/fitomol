@@ -1,25 +1,106 @@
-css
-/* Remove qualquer limite de altura da logo */
-.navbar-brand-logo img, 
-.navbar-brand-logo, 
+/* ===== Barra superior ===== */
+.navbar-brand-logo,
+.navbar-brand-logo img,
 .navbar-logo {
-  height: 60px !important;  /* Ajuste este valor para o tamanho desejado */
-  max-height: none !important; 
+  height: 45px !important;
+  max-height: none !important;
   width: auto !important;
 }
 
-/* Ajusta o container para não cortar a imagem */
-.navbar-brand {
-  height: auto !important;
-  padding-top: 5px !important;
-  padding-bottom: 5px !important;
+.navbar {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  min-height: 0 !important;
 }
 
-/* Centraliza os itens do menu com a nova altura da barra */
+.navbar-brand {
+  height: auto !important;
+  padding-top: 2px !important;
+  padding-bottom: 2px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.navbar .nav-link {
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+}
+
 .navbar-nav {
   align-items: center;
 }
 
+/* ===== Página e espaçamentos ===== */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh !important;
+}
+
+#quarto-content {
+  flex: 0 0 auto !important;
+  min-height: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+main.content,
+#title-block-header {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+main.content {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+main.content hr:first-of-type {
+  margin-top: 10px;
+}
+
+main.content hr:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* remove a linha vazia de 60px do Quarto */
+div#quarto-content.page-columns.page-rows-contents {
+  grid-template-rows: [content-top] max-content [content-bottom] 0px [page-bottom] !important;
+}
+
+/* ===== Barra verde no rodapé ===== */
+body::after {
+  content: "";
+  display: block;
+  height: 35px;
+  flex-shrink: 0;
+  margin-top: auto;
+  background-color: #00943E;
+}
+
+/* ===== Nome do laboratório ===== */
+.nome-lab {
+  text-align: center;
+  font-family: "Times New Roman", serif;
+  font-size: clamp(0.6rem, 2.4vw, 1.8rem);
+  white-space: nowrap;
+  color: #000;
+  margin: 10px 0 20px !important;
+}
+
+.nome-lab span {
+  font-weight: bold;
+  padding: 0 2px;
+}
+
+.nome-lab .a { background: #ff0000; }
+.nome-lab .t { background: #00ff00; }
+.nome-lab .g { background: #ffff00; }
+.nome-lab .c { background: #0000ff; color: #fff; }
+
+/* ===== Publicações ===== */
 .publicacao {
   display: flex;
   gap: 20px;
@@ -37,5 +118,13 @@ css
 
 .publicacao h3 {
   margin-top: 0;
-  font-size: 1.15rem;
+  font-size: 1.4rem;
+}
+
+.publicacao p {
+  font-size: 1.2rem;
+}
+
+.publicacao p em {
+  font-weight: bold;
 }

@@ -1,0 +1,10 @@
+/*-- scss:defaults --*/
+$navbar-bg: #004B80;
+$navbar-fg: #ffffff;
+$navbar-hl: #cfe8ff;
+
+/*-- scss:rules --*/
+.navbar .nav-link,
+.navbar .menu-text {
+  font-weight: bold;
+}

@@ -2,9 +2,9 @@ project:
   type: website
 
 website:
-  favicon: "Fotos/fitomol2.jpeg"
+  favicon: "Fotos/favicon.png"
   navbar:
-    logo: "Fotos/fitomol2.png"
+    logo: "Fotos/fitomol_logo.png"
     left:
       - href: index.qmd
         text: Home
@@ -21,7 +21,7 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, ufla.scss]
     css: styles.css
     toc: false
 
