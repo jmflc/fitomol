@@ -1,10 +1,9 @@
-
 ---
 pagetitle: "FITOMOL"
 ---
 
 ::: {layout-ncol="1" style="text-align: center;"}
-![](Fotos/fitomol2.png){width="300px"}
+![](Fotos/fitomol3.png){width="600"}
 :::
 
 ------------------------------------------------------------------------

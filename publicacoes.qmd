@@ -1,11 +1,20 @@
-
 ---
 pagetitle: "Publicações"
 ---
 
+```{=html}
+<div class="publicacao">
+  <img src="Artigos/artigo1.png" alt="Imagem do artigo 1">
+  <div>
+  <h3><a href="https://doi.org/10.3390/jof11030230" target="_blank">A New Root and Trunk Rot Disease of Grapevine Plantlets Caused by <em>Fusarium</em> in Four Species Complexes</a></h3>
+    <p>Cruz, J. M. F. L.; Farias, O. R.; Araújo, B. C. L.; Rivera, A. V.; Souza, C. R.; Souza, J. T. <em>Journal of Fungi</em>, 11(3), 230, 2025.</p>
+  </div>
+</div>
+```
+
 ------------------------------------------------------------------------
 
-::: {.callout-tip}
+::: callout-tip
 ## Em Construção
 
 Estamos organizando nossa lista de publicações científicas.

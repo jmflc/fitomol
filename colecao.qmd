@@ -1,11 +1,14 @@
-
 ---
 pagetitle: "Coleção"
 ---
 
+::: {layout-ncol="1" style="text-align: center;"}
+![](Fotos/LFM.png){width="400"}
+:::
+
 ------------------------------------------------------------------------
 
-::: {.callout-tip}
+::: callout-tip
 ## Em Construção
 
 Informações detalhadas sobre nossa coleção biológica serão publicadas em breve.
