@@ -153,3 +153,39 @@ body::after {
 .gifs img[src$="bacteria4.gif"] {
     transform: translate(0, 23%) scale(1.58);
 }
+
+/* ajustes para celular */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  body { overflow-x: hidden; }
+
+  main.content { font-size: 0.95rem; }
+  main.content h1 { font-size: 1.5rem; }
+  main.content h2 { font-size: 1.25rem; }
+  main.content h3 { font-size: 1.1rem; }
+
+  /* foto principal */
+  main.content img[src$="fitomol3.png"],
+  main.content img[src$="fitomol3.PNG"] {
+    width: 100% !important;
+  }
+
+  /* logos de apoio menores */
+  #apoio-e-colaboração img {
+    max-width: 90px;
+  }
+
+  .nome-lab {
+    font-size: 3.2vw !important;
+  }
+
+  .navbar-brand-logo,
+  .navbar-brand-logo img,
+  .navbar-logo {
+    height: 36px !important;
+  }
+}
