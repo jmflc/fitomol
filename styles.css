@@ -286,3 +286,7 @@ body::after {
 @media (max-width: 767px) {
   body::after { font-size: 9px !important; }
 }
+/* amplia a bacteria1 */
+.gifs img[src$="bacteria1.gif"] {
+  transform: translate(0, 2%) scale(1.13);
+}
