@@ -270,33 +270,3 @@ img {
     padding-bottom: 6px !important;
   }
 }
-
-/* logo centralizada só no celular */
-@media (max-width: 991px) {
-  .navbar .container-fluid {
-    position: relative !important;
-    min-height: 44px;
-  }
-
-  .navbar .navbar-brand-container {
-    position: absolute !important;
-    top: 0;
-    bottom: 0;
-    left: 0 !important;
-    right: 0 !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    pointer-events: none;
-  }
-
-  .navbar .navbar-brand-container a {
-    pointer-events: auto;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-}
