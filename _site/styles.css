@@ -163,10 +163,10 @@ img {
 @media (max-width: 600px) {
   body { overflow-x: hidden; }
 
-  main.content { font-size: 0.95rem; }
-  main.content h1 { font-size: 1.5rem; }
-  main.content h2 { font-size: 1.25rem; }
-  main.content h3 { font-size: 1.1rem; }
+    main.content { font-size: 0.8rem; }
+  main.content h1 { font-size: 1.3rem; }
+  main.content h2 { font-size: 1.1rem; }
+  main.content h3 { font-size: 1rem; }
 
   /* foto principal */
   main.content img[src$="fitomol3.png"],
@@ -232,5 +232,19 @@ img {
   .navbar {
     padding-top: 4px !important;
     padding-bottom: 4px !important;
+  }
+}
+
+/* texto menor no celular */
+@media (max-width: 767px) {
+  html {
+    font-size: 13px !important;
+  }
+
+  body,
+  main.content p,
+  main.content li,
+  main.content td {
+    font-size: 1rem !important;
   }
 }
