@@ -1,11 +1,31 @@
-
 ---
 pagetitle: "Resinário"
 ---
 
+```{=html}
+<div class="gifs">
+  <img src="Videos/trichoderma1.gif" alt="Trichoderma 1">
+  <img src="Videos/trichoderma2.gif" alt="Trichoderma 2">
+  <img src="Videos/trichoderma3.gif" alt="Trichoderma 3">
+  <img src="Videos/trichoderma4.gif" alt="Trichoderma 4">
+  <img src="Videos/trichoderma5.gif" alt="Trichoderma 5">
+  <img src="Videos/trichoderma6.gif" alt="Trichoderma 6">
+</div>
+```
+
+```{=html}
+<div class="gifs">
+  <img src="Videos/bacteria1.gif" alt="Bactéria 1">
+  <img src="Videos/bacteria2.gif" alt="Bactéria 2">
+  <img src="Videos/bacteria3.gif" alt="Bactéria 3">
+  <img src="Videos/bacteria4.gif" alt="Bactéria 4">
+  <img src="Videos/bacteria5.gif" alt="Bactéria 5">
+  <img src="Videos/bacteria6.gif" alt="Bactéria 6">
+</div>
+```
 ------------------------------------------------------------------------
 
-::: {.callout-tip}
+::: callout-tip
 ## Em Construção
 
 Esta seção apresentará as informações sobre o nosso Resinário. Estamos preparando o conteúdo.

@@ -128,3 +128,28 @@ body::after {
 .publicacao p em {
   font-weight: bold;
 }
+
+/* seis GIFs usando quase toda a largura da tela */
+.gifs {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  width: 94vw;
+  max-width: none;
+  margin: 15px 0 15px calc(50% - 47vw);
+}
+
+.gifs img {
+  width: 100%;
+  min-width: 0;
+}
+
+/* recorta a borda de um GIF específico */
+.gifs img[src$="trichoderma4.gif"] {
+  clip-path: circle(48% at 50% 50%);
+}
+
+/* amplia e centraliza a primeira bactéria */
+.gifs img[src$="bacteria4.gif"] {
+    transform: translate(0, 23%) scale(1.58);
+}
